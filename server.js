@@ -4,6 +4,10 @@ import cors from 'cors';
 import { getPool, query } from './db.js';
 
 const app = express();
+app.get("/", (req, res) => {
+  res.send("API Pneusfinder attiva");
+});
+
 const port = process.env.PORT || 3000;
 const corsOrigin = process.env.CORS_ORIGIN || '*';
 
